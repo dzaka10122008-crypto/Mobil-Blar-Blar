@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STREET RUSH 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading"><div class="loader-car">▰</div><h2>STREET RUSH 3D</h2><p>MEMUAT KOTA...</p></div>
+  <div id="app">
+    <header class="topbar">
+      <div class="logo">STREET<span>RUSH</span><small>3D FREE DRIVE</small></div>
+      <div class="top-actions"><span class="live-dot"></span> FREE ROAM <button id="pauseBtn">Ⅱ</button></div>
+    </header>
+
+    <div class="hud">
+      <div class="speed-card"><div class="label">KECEPATAN</div><div class="speed"><span id="speed">000</span><small>KM/H</small></div></div>
+      <div class="info-card"><div class="label">JARAK TEMPUH</div><strong id="distance">0.00 <small>KM</small></strong></div>
+      <div class="gear-card"><div class="label">MODE</div><strong id="gear">D</strong></div>
+    </div>
+
+    <div class="crosshair">+</div>
+    <div class="hint" id="hint">WASD / PANAH untuk mengemudi <b>•</b> SPACE untuk rem tangan <b>•</b> C ganti kamera</div>
+    <div class="pause-overlay" id="pauseOverlay" hidden>
+      <div class="pause-box"><div class="pause-title">PAUSED</div><p>Istirahat sebentar, pembalap.</p><button id="resumeBtn">LANJUTKAN</button><button id="resetBtn" class="secondary">ULANGI POSISI</button></div>
+    </div>
+    <div class="mobile-controls">
+      <div class="steer">
+        <button data-control="left">◀</button><button data-control="right">▶</button>
+      </div>
+      <div class="pedals">
+        <button data-control="brake" class="brake">REM</button><button data-control="gas" class="gas">GAS</button>
+      </div>
+    </div>
+    <div class="bottom-brand">STREET RUSH <span>3D</span><small>EXPLORE THE CITY • ENJOY THE DRIVE</small></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
